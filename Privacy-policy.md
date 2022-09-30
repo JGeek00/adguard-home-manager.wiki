@@ -1,0 +1,2 @@
+# Privacy policy 
+AdGuard Home Manager does not collect any personal user data. All data stored into the application is kept on the user's device. All the logs are stored only into the device and removed when the application is closed. Sharing it is up to the end user.
