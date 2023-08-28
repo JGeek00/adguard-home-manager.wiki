@@ -24,7 +24,7 @@ If you have your AdGuard Home server behind a reverse proxy, you have to do an e
 ## Home Assistant
 If you have your AdGuard Home server installed on Home Assistant you can use AdGuard Home Manager.
 
-Make sure you have set a port for the web administration panel on the settings.
+Make sure you have set a port for the web administration panel on the settings (if the Web Interface port field doesn't appear, enable the switch).
 <img width="882" alt="image" src="https://user-images.githubusercontent.com/47545344/206598375-6f56495e-53cc-49b0-a3cb-16541e7a447b.png">
 
 Then, on the app, put on the IP address / domain field the IP address or domain of the server, and on the port field, the port that you have just set on the previous step. Then, on the bottom of the screen, enable the "Running on Home Assistant" toggle.
