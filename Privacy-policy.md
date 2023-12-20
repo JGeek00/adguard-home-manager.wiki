@@ -22,4 +22,4 @@ AdGuard Home Manager uses an error logging system. This software sends informati
   * Version
   * Error stacktrace
 
-Under ANY CIRCUNSTANCE there will be captured user's personal information such as emails, usernames, passwords, geolocation, carrier info, phone number, installed apps or any other information that could be used to track an user on the Internet or to create a virtual profile of a single user or a group of users.
+Under NO CIRCUMSTANCE will there be captured user's personal information such as emails, usernames, passwords, geolocation, carrier info, phone number, installed apps or any other information that could be used to track an user on the Internet or to create a virtual profile of a single user or a group of users.
